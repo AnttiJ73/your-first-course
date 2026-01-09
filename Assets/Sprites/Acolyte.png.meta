@@ -109,8 +109,8 @@ TextureImporter:
       name: Acolyte_0
       rect:
         serializedVersion: 2
-        x: 38
-        y: 182
+        x: 19
+        y: 173
         width: 89
         height: 89
       alignment: 0
@@ -131,8 +131,8 @@ TextureImporter:
       name: Acolyte_1
       rect:
         serializedVersion: 2
-        x: 174
-        y: 179
+        x: 129
+        y: 198
         width: 49
         height: 60
       alignment: 0
@@ -153,8 +153,8 @@ TextureImporter:
       name: Acolyte_2
       rect:
         serializedVersion: 2
-        x: 29
-        y: 13
+        x: 189
+        y: 111
         width: 107
         height: 148
       alignment: 0
@@ -167,6 +167,72 @@ TextureImporter:
       bones: []
       spriteID: 576c55b761abdc380800000000000000
       internalID: -8949292278794041739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Acolyte_3
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 22
+        width: 113
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3be86bcced74a6145bd9be74f007b75d
+      internalID: -1851496817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Acolyte_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 123
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c625710b077b84a4f96ed70b8377bd13
+      internalID: 1274611103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Acolyte_5
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 4
+        width: 66
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62b56043c32017e42bba67b2cf5ea569
+      internalID: -678048316
       vertices: []
       indices: 
       edges: []
@@ -190,6 +256,9 @@ TextureImporter:
       Acolyte_0: 2388416421774884644
       Acolyte_1: -1255026029464306247
       Acolyte_2: -8949292278794041739
+      Acolyte_3: -1851496817
+      Acolyte_4: 1274611103
+      Acolyte_5: -678048316
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

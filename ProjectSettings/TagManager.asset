@@ -11,22 +11,22 @@ TagManager:
   - 
   - Water
   - UI
+  - Terrain
+  - 
+  - 
+  - Player Collisions
+  - Player Hitbox
+  - Player Projectiles
+  - 
+  - 
+  - Enemy Collisions
+  - Enemy Hitbox
+  - Enemy Projectiles
   - 
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Neutral
+  - Interactables
   - 
   - 
   - 

@@ -12,7 +12,10 @@ public class Chest : MonoBehaviour, IDamageable
             GetComponent<SpriteRenderer>().sprite = _openedSprite;
             GetComponent<Collider2D>().enabled = false;
             _opened = true;
-            Debug.Log("Chest Opened, Found 10 Coins!");
+
+            PlayerResources playerResources = FindFirstObjectByType<PlayerResources>();
+            playerResources.AddCoins(10);
+
         }
     }
 }

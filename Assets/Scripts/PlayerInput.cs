@@ -72,10 +72,10 @@ public class PlayerInput : MonoBehaviour
             _isAbilityActive = _abilityAction.ReadValue<float>() > 0.5f;
 
         if (_weaponSwitchAction != null)
-            _weaponSwitchPressed = _weaponSwitchAction.ReadValue<float>() > 0.5f;
+            _weaponSwitchPressed = _weaponSwitchAction.triggered;
 
         if (_interactAction != null)
-            _interactPressed = _interactAction.ReadValue<float>() > 0.5f;
+            _interactPressed = _interactAction.triggered;
     }
 
     public static Vector2 MoveInput
